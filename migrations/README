@@ -1,0 +1,20 @@
+Single-database configuration for Flask.
+# Flask Superheroes API
+
+
+## Description
+A RESTful Flask API for tracking superheroes and their superpowers.
+
+
+## Author
+Abdullahi Haji
+
+
+## Setup Instructions
+```bash
+pip install -r requirements.txt
+flask db init
+flask db migrate
+flask db upgrade
+python seed.py
+python app.py
